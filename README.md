@@ -13,7 +13,7 @@
 
 ### Landing Page
 ![Landing Page](screenshots/landing-page.png)
-*Modern, responsive landing page with glassmorphism design*
+*Modern, responsive landing page with Brutalism design*
 
 ### Upload Interface
 ![Upload Interface](screenshots/upload-page.png)
